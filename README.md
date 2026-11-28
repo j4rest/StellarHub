@@ -1,4 +1,17 @@
+
 <div align="center">
+
+# 🌟 StellarHub
+
+**The control center for your PC**
+
+[🇬🇧 English](README.md) · [🇷🇺 Русский](README.ru.md)
+
+</div>
+
+---
+
+*(далее оставьте оригинальное английское содержимое)*<div align="center">
 
 # 🪐 StellarHub
 
