@@ -1,12 +1,12 @@
-{
-  "Automatic": "Автоматически",
-  "Same as Windows: {lang}": "Как в Windows: {lang}",
-  "English": "Английский",
-  "Spanish": "Испанский",
-  "Portuguese (Brazil)": "Португальский (Бразилия)",
-  "Italian": "Итальянский",
-  "French": "Французский",
-  "Chinese (Simplified)": "Китайский (упрощённый)",
-  "Japanese": "Японский",
-  "Last analysis: {when}": "Последний анализ: {when}"
+﻿{
+  "Automatic": "РђРІС‚РѕРјР°С‚РёС‡РµСЃРєРё",
+  "Same as Windows: {lang}": "РљР°Рє РІ Windows: {lang}",
+  "English": "РђРЅРіР»РёР№СЃРєРёР№",
+  "Spanish": "РСЃРїР°РЅСЃРєРёР№",
+  "Portuguese (Brazil)": "РџРѕСЂС‚СѓРіР°Р»СЊСЃРєРёР№ (Р‘СЂР°Р·РёР»РёСЏ)",
+  "Italian": "РС‚Р°Р»СЊСЏРЅСЃРєРёР№",
+  "French": "Р¤СЂР°РЅС†СѓР·СЃРєРёР№",
+  "Chinese (Simplified)": "РљРёС‚Р°Р№СЃРєРёР№ (СѓРїСЂРѕС‰С‘РЅРЅС‹Р№)",
+  "Japanese": "РЇРїРѕРЅСЃРєРёР№",
+  "Last analysis: {when}": "РџРѕСЃР»РµРґРЅРёР№ Р°РЅР°Р»РёР·: {when}"
 }
