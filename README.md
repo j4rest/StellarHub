@@ -1,5 +1,23 @@
+<<<<<<< HEAD
 <div align="center">
 
+=======
+
+<div align="center">
+
+# 🌟 StellarHub
+
+**The control center for your PC**
+
+[🇬🇧 English](README.md) · [🇷🇺 Русский](README.ru.md)
+
+</div>
+
+---
+
+*(далее оставьте оригинальное английское содержимое)*<div align="center">
+
+>>>>>>> 04f6c559a7f082d35fd256f51962bd26c7cafeae
 # 🪐 StellarHub
 
 **The control center for your Windows PC.**
